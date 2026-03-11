@@ -64,9 +64,6 @@ defmodule VulnerableElixirApp.MixProject do
       {:sweet_xml, "~> 0.6"},
       {:yamerl, "~> 0.7"},
 
-      # Template engines
-      {:eex, "~> 1.8"},
-
       # File upload
       {:arc, "~> 0.11"},
       {:arc_ecto, "~> 0.11"},
